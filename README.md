@@ -1,5 +1,4 @@
-Jesse Rosas
-Chase Rebstock
+Jesse Rosas and Chase Rebstock
 
 # Tiger Table
 
